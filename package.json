@@ -1,0 +1,14 @@
+
+{
+  "name": "assignment1-yersainova",
+  "version": "1.0.0",
+  "description": "Songs REST API - Variant 7",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "author": "Dariya Yersainova",
+  "license": "ISC",
+  "dependencies": {}
+}
