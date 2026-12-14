@@ -1,0 +1,48 @@
+
+[
+  {
+    "id": "a1000000-0000-4000-8000-000000000001",
+    "title": "Diamonds",
+    "artist": "Rihanna",
+    "genre": "Pop",
+    "durationSec": 225,
+    "createdAt": "2026-12-14T08:00:00.000Z",
+    "updatedAt": "2026-12-14T08:00:00.000Z"
+  },
+  {
+    "id": "a1000000-0000-4000-8000-000000000002",
+    "title": "Shadow",
+    "artist": "SEVENTEEN",
+    "genre": "K-pop",
+    "durationSec": 212,
+    "createdAt": "2026-12-14T08:00:00.000Z",
+    "updatedAt": "2026-12-14T08:00:00.000Z"
+  },
+  {
+    "id": "a1000000-0000-4000-8000-000000000003",
+    "title": "MAESTRO",
+    "artist": "SEVENTEEN",
+    "genre": "K-pop",
+    "durationSec": 198,
+    "createdAt": "2026-12-14T08:00:00.000Z",
+    "updatedAt": "2026-12-14T08:00:00.000Z"
+  },
+  {
+    "id": "a1000000-0000-4000-8000-000000000004",
+    "title": "Ізін көрем",
+    "artist": "Zhanar Dugalova",
+    "genre": "Pop",
+    "durationSec": 210,
+    "createdAt": "2026-12-14T08:00:00.000Z",
+    "updatedAt": "2026-12-14T08:00:00.000Z"
+  },
+  {
+    "id": "a1000000-0000-4000-8000-000000000005",
+    "title": "Heaven",
+    "artist": "TAEMIN",
+    "genre": "K-pop",
+    "durationSec": 193,
+    "createdAt": "2026-12-14T08:00:00.000Z",
+    "updatedAt": "2026-12-14T08:00:00.000Z"
+  }
+]
