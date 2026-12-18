@@ -100,7 +100,7 @@
         "header": [],
         "body": {
           "mode": "raw",
-          "raw": "\n{\n  \"title\": \"Umbrella\",\n  \"artist\": \"Rihanna\",\n  \"genre\": \"Pop\",\n  \"durationSec\": 275\n}\n\n{\n  \"title\": \"Umbrella\",\n  \"artist\": \"Rihanna\",\n  \"genre\": \"Pop\",\n  \"durationSec\": 275\n}",
+          "raw": "{\n  \"title\": \"Umbrella\",\n  \"artist\": \"Rihanna\",\n  \"genre\": \"Pop\",\n  \"durationSec\": 275\n}",
           "options": {
             "raw": {
               "language": "json"
@@ -248,6 +248,55 @@
             "api",
             "songs",
             "3006101e-8330-4eec-9040-d06a188a61ce"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST Invalid JSON",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Umbrella\",\n  \"artist\": \"Rihanna\",",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/songs",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "songs"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Unsupported Method",
+      "request": {
+        "method": "OPTIONS",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/songs",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "songs"
           ]
         }
       },
