@@ -62,3 +62,27 @@ This assignment helped me understand REST APIs,
 HTTP methods, CRUD operations, data validation,
 JSON storage, and API testing with Postman.
 
+## cURL Examples
+
+Get all songs:
+
+```bash
+curl http://localhost:3000/api/songs
+```
+
+Filter songs by artist:
+
+```bash
+curl "http://localhost:3000/api/songs?artist=Rihanna"
+```
+
+Test unsupported method:
+
+```bash
+curl -i -X OPTIONS http://localhost:3000/api/songs
+```
+
+## AI Usage Statement
+
+ChatGPT was used to assist with code development,debugging
+The API requests were tested manually using Postman.
